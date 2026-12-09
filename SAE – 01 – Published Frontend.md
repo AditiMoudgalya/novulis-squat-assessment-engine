@@ -2,9 +2,7 @@
 
 ### Published Frontend
 
-**Designed and Developed by Aditi Moudgalya**
-
-*Hiring Assessment Submission for a Product Role at Novulis*
+**Designed and Developed by Aditi Moudgalya** for *Hiring Assessment Submission for a Product Role at Novulis*
 
 ---
 
@@ -31,5 +29,3 @@ The recorded product demonstration, available separately in this repository, sho
 For the Product Requirements Document (PRD), system architecture, technology stack, testing outcomes, implementation decisions and MVP limitations, please refer to the [README](README.md).
 
 ---
-
-**Designed and Developed by Aditi Moudgalya**
