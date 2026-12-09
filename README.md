@@ -2,9 +2,7 @@
 
 ### Evidence-Grounded AI for Squat Technique Assessment
 
-**Designed and Developed by Aditi Moudgalya**
-
-*Hiring Assessment Submission for a Product Role at Novulis*
+**Designed and Developed by Aditi Moudgalya** for Hiring Assessment Submission for a Product Role at Novulis.
 
 ---
 
