@@ -17,7 +17,7 @@ This README file serves as comprehensive product documentation, incorporating a 
 The public repository comprises:
 
 - README – Product and technical documentation.
-- SAE – 01 – Live Application.
+- SAE – 01 – Published Frontend.
 - SAE – 02 – Product Demonstration.
 
 The underlying implementation source files, assessment skill definitions and AI instructions are retained separately.
@@ -26,10 +26,10 @@ The underlying implementation source files, assessment skill definitions and AI 
 
 | Resource | Access |
 |---|---|
-| Published Frontend | [Launch Squat Assessment Engine](https://aditim-novulis-assessment.figma.site/) |
+| Published Frontend | [Access Squat Assessment Engine](https://aditim-novulis-assessment.figma.site/) |
 | Recorded Product Demonstration | Available separately in this repository |
 
-**Application Availability:** The consumer-facing application is publicly hosted through Figma Make. The computational backend and n8n orchestration environment are hosted locally, with ngrok facilitating communication between the published frontend and locally hosted infrastructure.
+**Application Availability:** The consumer-facing frontend is publicly hosted through Figma Make. The computational backend and n8n orchestration environment are hosted locally, with ngrok facilitating communication between the published frontend and locally hosted infrastructure.
 
 Live video analysis requires the local services and ngrok tunnel to be operational. The recorded product demonstration provides an alternative means of reviewing the working end-to-end application.
 
@@ -397,7 +397,7 @@ Translates computational and AI-generated outputs into an interactive consumer-f
 
 | Component | Hosting Environment |
 |---|---|
-| Consumer-Facing Application | Publicly hosted through Figma Make |
+| Consumer-Facing Frontend | Publicly hosted through Figma Make |
 | n8n Workflow Orchestration | Locally hosted within Docker |
 | Python Computational Backend | Locally hosted |
 | Assessment Artefacts | Local file system |
