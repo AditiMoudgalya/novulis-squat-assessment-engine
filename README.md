@@ -26,7 +26,7 @@ The underlying implementation source files, assessment skill definitions and AI 
 
 | Resource | Access |
 |---|---|
-| Live Application | [Launch Squat Assessment Engine](https://aditim-novulis-assessment.figma.site/) |
+| Published Frontend | [Launch Squat Assessment Engine](https://aditim-novulis-assessment.figma.site/) |
 | Recorded Product Demonstration | Available separately in this repository |
 
 **Application Availability:** The consumer-facing application is publicly hosted through Figma Make. The computational backend and n8n orchestration environment are hosted locally, with ngrok facilitating communication between the published frontend and locally hosted infrastructure.
