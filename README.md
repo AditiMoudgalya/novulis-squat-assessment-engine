@@ -35,7 +35,7 @@ Live video analysis requires the local services and ngrok tunnel to be operation
 
 ---
 
-## Product Requirements Document (PRD) - Sections 03 through 08 collectively constitute the Product Requirements Document (PRD), encompassing product requirements, product experience, system architecture, technology selection, product and architectural decisions, and testing and validation.
+**Product Requirements Document (PRD)** – Sections 03 through 08 collectively constitute the Product Requirements Document (PRD), encompassing product requirements, product experience, system architecture, technology selection, product and architectural decisions, and testing and validation.
 
 ## 03. Product Strategy, Requirements and Scope
 
