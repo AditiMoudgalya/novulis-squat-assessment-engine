@@ -591,9 +591,7 @@ The MVP was developed using an AI-assisted, iterative implementation approach, w
 - End-to-end integration, testing and refinement.
 - Product documentation and demonstration preparation.
 
-The implementation prioritised locally hosted computational processing and orchestration to minimise incremental infrastructure expenditure.
-
-Actual development effort, platform credit consumption and API expenditure are to be finalised before submission.
+The implementation prioritised locally hosted computational processing and orchestration to minimise incremental infrastructure expenditure. The only costs incurred were those associated with the ChatGPT and Figma Make subscriptions. No additional expenditure was incurred for API usage, computational processing, workflow orchestration, hosting or infrastructure.
 
 ---
 
